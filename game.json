@@ -1,0 +1,26 @@
+{
+  "title": "TMNT2",
+  "slug": "tmnt2-gniea4",
+  "version": "0.1.0",
+  "android_package": "org.nimbusrecomp.tmnt2",
+  "games": [
+    {
+      "id": "GNIEA4",
+      "title": "TMNT2",
+      "console": "gc",
+      "main_dol_sha256": "4c5402560add016ddbf1d0aa73ffd69ca995c5dbac8546a7c8dfc4640722b859",
+      "target_fps": 0,
+      "idle": "",
+      "lift": {
+        "folder": "lift",
+        "options": [
+          "--pipeline",
+          "chain",
+          "--opt",
+          "O2 + ThinLTO"
+        ],
+        "disc_files": []
+      }
+    }
+  ]
+}
