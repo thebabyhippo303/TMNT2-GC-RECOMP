@@ -155,7 +155,7 @@ subprocess.run([
     "--rename-manifest-package", cfg["app_package"],
     "--java", str(gen_java), "--auto-add-overlay",
     "-0", "db", "-0", "png", "-0", "json",
-    str(res_zip), "--min-sdk-version", str(cfg.get("min_sdk", 30)), "--target-sdk-version", str(cfg.get("target_sdk", 34)),
+    str(res_zip), "--min-sdk-version", "30", "--target-sdk-version", "34",
 ], check=True, capture_output=True, text=True)
 
 print(f"@RC_APROG|68|Compiling Java Observatory Launcher & DEXing with d8", flush=True)
@@ -173,7 +173,7 @@ subprocess.run(
 )
 class_files = sorted(classes_dir.rglob("*.class"))
 subprocess.run(
-    [str(bt / "d8"), "--release", "--min-api", str(cfg.get("min_sdk", 30)), "--lib", str(android_jar), "--output", str(work),
+    [str(bt / "d8"), "--release", "--min-api", "30", "--lib", str(android_jar), "--output", str(work),
      *map(str, class_files)],
     check=True, capture_output=True, text=True,
 )
