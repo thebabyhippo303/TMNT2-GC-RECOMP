@@ -6,13 +6,13 @@
 
 `build.py` checks the game ID and `main.dol` before it uses a disc.
 
-## Finished programs, version 0.1.1
+## Finished programs, version 0.1.2
 
 | System | File | SHA-256 |
 | :--- | :--- | :--- |
-| Linux x86-64 | `tmnt2-gniea4-linux-x86_64.run` | `9ef4dec104a0b995c4bd02c52c52979de1bcc2867887df0123b5ee126225c1dd` |
-| Windows x64 | `tmnt2-gniea4-windows-x86_64.exe` | `855df11170a7706188cd945e59482d09b4b971da019bb0776a1e117ffad519c3` |
-| Android arm64 | `tmnt2-gniea4-android-arm64.apk` | `55e46b92822971a12cd0cba24b79fbb292748acc02f83bde286b29e7656702cd` |
+| Linux x86-64 | `tmnt2-gniea4-linux-x86_64.run` | `a0be210b8e8132d14c8707be50ecdbe5d7f7512a78669c964a0a7ace3d17469d` |
+| Windows x64 | `tmnt2-gniea4-windows-x86_64.exe` | `9f9ebc92d6c2e7f2b215722d06005e8ffff8ea5f6891cc89bd4b70c52e082f7f` |
+| Android arm64 | `tmnt2-gniea4-android-arm64.apk` | `eb20132d7e3d533e7eec57ef65ade06002058902cc13197d0fa92b08120fdcb5` |
 
 These record how the programs were made. They don't say how far the game has been played.
 
@@ -20,8 +20,8 @@ These record how the programs were made. They don't say how far the game has bee
 
 | Part | Source | Revision |
 | :--- | :--- | :--- |
-| Host | https://github.com/thebabyhippo303/Kami-No-Shinden | `5edcd97a8040bb4d02544514998df20b15785244` |
-| Renderer | https://github.com/thebabyhippo303/eye-of-providence | `v0.1.24` |
+| Host | https://github.com/thebabyhippo303/Kami-No-Shinden | `6d4b5437bf5b5f779dc0931b54af9e8170af176b` |
+| Renderer | https://github.com/thebabyhippo303/eye-of-providence | `v0.1.26` |
 | Lifter | https://github.com/thebabyhippo303/Nimbus-Lifter | `66c75eb4c045be1be1324e05ce33ac24fa9ce8c0` |
 | SDL 3.4.10 | https://github.com/libsdl-org/SDL | `12b34280415ec8418c864408b93d008a20a6530687ee613d60bfbd20411f2785` (archive SHA-256) |
 
